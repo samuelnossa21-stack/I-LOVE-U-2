@@ -217,16 +217,17 @@
         <!-- CAPÍTULO 1: NUESTROS 9 MESES -->
         <section id="nueve-meses" class="reveal scroll-mt-24">
             <div class="bg-white rounded-3xl shadow-xl shadow-roseSoft/40 border border-roseSoft/80 overflow-hidden">
-                    <!-- Fotografía foto6 -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 items-center">
+                    <!-- Fotografía foto8 (intercambiada con foto6) -->
                     <div class="lg:col-span-5 p-6 sm:p-8 bg-gradient-to-br from-blush to-roseSoft/40 flex flex-col items-center justify-center">
                         <div class="relative group w-full max-w-sm">
                             <div class="absolute -inset-2 bg-gradient-to-r from-rose-300 to-goldWarm rounded-3xl blur opacity-30 group-hover:opacity-60 transition duration-500 pointer-events-none"></div>
                             <div class="relative bg-white p-3 rounded-3xl shadow-md">
                                 <div class="relative w-full h-80 sm:h-96 rounded-2xl overflow-hidden bg-blush/60">
-                                    <!-- Foto precargada directamente como foto6 (con respaldo automático de extensiones) -->
+                                    <!-- Foto precargada directamente como foto8 -->
                                     <img id="img-photo-1"
-                                         src="foto6.jpg" 
-                                         data-basename="foto6"
+                                         src="foto8.jpg" 
+                                         data-basename="foto8"
                                          alt="Nosotros abrazados celebrando nuestros 9 meses" 
                                          onerror="handleImageError(1)"
                                          class="w-full h-full object-cover">
@@ -240,10 +241,10 @@
                                         </svg>
                                         <p class="font-serif font-bold text-burgundy text-base">Nuestros 9 Meses Juntos</p>
                                         <p class="text-xs text-gray-600 mt-1.5 leading-relaxed">
-                                            Archivo enlazado: <span class="font-mono text-[11px] bg-white/90 px-1.5 py-0.5 rounded border border-rose-200 text-burgundy">foto6 (.jpg / .jpeg / .png / .webp)</span>
+                                            Archivo enlazado: <span class="font-mono text-[11px] bg-white/90 px-1.5 py-0.5 rounded border border-rose-200 text-burgundy">foto8 (.jpg / .jpeg / .png / .webp)</span>
                                         </p>
                                         <p class="text-[11px] text-gray-500 mt-2">
-                                            Asegúrate de que <span class="font-semibold">foto6</span> esté en la misma carpeta que este HTML.
+                                            Asegúrate de que <span class="font-semibold">foto8</span> esté en la misma carpeta que este HTML.
                                         </p>
                                     </div>
                                 </div>
@@ -325,39 +326,62 @@
                             </p>
                         </div>
                     </div>
+
                     <!-- Fotografía foto7 -->
                     <div class="lg:col-span-5 p-6 sm:p-8 bg-gradient-to-bl from-goldLight/30 via-blush to-roseSoft/40 flex flex-col items-center justify-center order-1 lg:order-2">
                         <div class="relative group w-full max-w-sm">
                             <div class="absolute -inset-2 bg-gradient-to-r from-goldWarm to-rose-300 rounded-3xl blur opacity-30 group-hover:opacity-60 transition duration-500 pointer-events-none"></div>
                             <div class="relative bg-white p-3 rounded-3xl shadow-md">
-                                <div class="relative w-full h-80 sm:h-96 rounded-2xl overflow-hidden bg-blush/60">
-                                    <!-- Foto precargada directamente como foto8 (intercambiada con foto6) -->
-                                    <img id="img-photo-1"
-                                         src="foto8.jpg" 
-                                         data-basename="foto8"
-                                         alt="Nosotros abrazados celebrando nuestros 9 meses" 
-                                         onerror="handleImageError(1)"
+                                <div class="relative w-full h-80 sm:h-96 rounded-2xl overflow-hidden bg-goldLight/20">
+                                    <!-- Foto precargada directamente como foto7 -->
+                                    <img id="img-photo-2"
+                                         src="foto7.jpg" 
+                                         data-basename="foto7"
+                                         alt="Nosotros sonriendo en mi primera visita a tu casa" 
+                                         onerror="handleImageError(2)"
                                          class="w-full h-full object-cover">
-                                    
+
                                     <!-- Ilustración SVG de respaldo SOLO si ninguna extensión carga -->
-                                    <div id="fallback-photo-1" class="hidden absolute inset-0 flex flex-col items-center justify-center p-6 text-center bg-gradient-to-br from-blush via-roseSoft/60 to-cream rounded-2xl">
+                                    <div id="fallback-photo-2" class="hidden absolute inset-0 flex flex-col items-center justify-center p-6 text-center bg-gradient-to-br from-goldLight/40 via-blush to-cream rounded-2xl">
                                         <svg class="w-28 h-28 mb-3 drop-shadow-sm" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <circle cx="60" cy="60" r="54" fill="#FCEEF2" stroke="#F43F5E" stroke-width="2" stroke-dasharray="4 4"/>
-                                            <path d="M60 92C60 92 26 70.5 26 47.5C26 37.5 33.8 30 43.5 30C49.5 30 55.2 33 60 38.2C64.8 33 70.5 30 76.5 30C86.2 30 94 37.5 94 47.5C94 70.5 60 92 60 92Z" fill="#882D49"/>
-                                            <path d="M47 56C47 51.5 50.6 48 55 48C57.7 48 60 49.4 61.5 51.5C63 49.4 65.3 48 68 48C72.4 48 76 51.5 76 56C76 66 61.5 75.5 61.5 75.5C61.5 75.5 47 66 47 56Z" fill="#F8D7E0"/>
+                                            <circle cx="60" cy="60" r="54" fill="#FFFDF9" stroke="#D4AF37" stroke-width="2" stroke-dasharray="4 4"/>
+                                            <path d="M30 60L60 34L90 60H82V86H38V60H30Z" fill="#882D49"/>
+                                            <path d="M60 72C60 72 49 65 49 58C49 54.5 51.8 52 55 52C57 52 58.8 53 60 54.8C61.2 53 63 52 65 52C68.2 52 71 54.5 71 58C71 65 60 72 60 72Z" fill="#F8D7E0"/>
                                         </svg>
-                                        <p class="font-serif font-bold text-burgundy text-base">Nuestros 9 Meses Juntos</p>
+                                        <p class="font-serif font-bold text-burgundy text-base">Mi Primera Visita a Tu Casa</p>
                                         <p class="text-xs text-gray-600 mt-1.5 leading-relaxed">
-                                            Archivo enlazado: <span class="font-mono text-[11px] bg-white/90 px-1.5 py-0.5 rounded border border-rose-200 text-burgundy">foto8 (.jpg / .jpeg / .png / .webp)</span>
+                                            Archivo enlazado: <span class="font-mono text-[11px] bg-white/90 px-1.5 py-0.5 rounded border border-amber-200 text-burgundy">foto7 (.jpg / .jpeg / .png / .webp)</span>
                                         </p>
                                         <p class="text-[11px] text-gray-500 mt-2">
-                                            Asegúrate de que <span class="font-semibold">foto8</span> esté en la misma carpeta que este HTML.
+                                            Asegúrate de que <span class="font-semibold">foto7</span> esté en la misma carpeta que este HTML.
                                         </p>
                                     </div>
                                 </div>
+                                <div class="pt-3 pb-1 text-center">
+                                    <p class="font-serif italic text-burgundy text-sm">"Tu hogar, mi lugar favorito"</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CAPÍTULO 3: SU CUMPLEAÑOS -->
+        <section id="cumpleanos" class="reveal scroll-mt-24">
+            <div class="bg-gradient-to-br from-burgundyDark via-burgundy to-rose-900 text-white rounded-3xl shadow-2xl overflow-hidden relative">
+                <!-- Decoración dorada sutil -->
+                <div class="absolute top-0 right-0 w-64 h-64 bg-goldWarm/10 rounded-full blur-3xl -mr-20 -mt-20 pointer-events-none"></div>
+                <div class="absolute bottom-0 left-0 w-64 h-64 bg-rose-400/10 rounded-full blur-3xl -ml-20 -mb-20 pointer-events-none"></div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 items-center relative z-10">
+                    <!-- Fotografía foto6 (intercambiada con foto8) -->
+                    <div class="lg:col-span-5 p-6 sm:p-8 flex flex-col items-center justify-center">
+                        <div class="relative group w-full max-w-sm">
+                            <div class="absolute -inset-2 bg-gradient-to-r from-goldLight via-goldWarm to-rose-300 rounded-3xl blur opacity-40 group-hover:opacity-75 transition duration-500 pointer-events-none"></div>
                             <div class="relative bg-cream p-3 rounded-3xl shadow-xl">
                                 <div class="relative w-full h-80 sm:h-96 rounded-2xl overflow-hidden bg-goldLight/30">
-                                    <!-- Foto precargada directamente como foto6 (intercambiada con foto8) -->
+                                    <!-- Foto precargada directamente como foto6 -->
                                     <img id="img-photo-3"
                                          src="foto6.jpg" 
                                          data-basename="foto6"
@@ -382,6 +406,9 @@
                                             Asegúrate de que <span class="font-semibold">foto6</span> esté en la misma carpeta que este HTML.
                                         </p>
                                     </div>
+                                </div>
+                                <div class="pt-3 pb-1 text-center">
+                                    <p class="font-serif italic text-burgundy text-sm">"La cumpleañera más hermosa ✨"</p>
                                 </div>
                             </div>
                         </div>
